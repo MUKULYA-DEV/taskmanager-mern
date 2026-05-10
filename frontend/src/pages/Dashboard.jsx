@@ -11,7 +11,7 @@ const Dashboard = () => {
   // Forms State
   const [showProjectForm, setShowProjectForm] = useState(false);
   const [showTaskForm, setShowTaskForm] = useState(false);
-  
+
   // New Project State
   const [projectName, setProjectName] = useState('');
   const [projectDesc, setProjectDesc] = useState('');
@@ -196,7 +196,7 @@ const Dashboard = () => {
 
       {/* Lists Container */}
       <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(400px, 1fr))', gap: '24px' }}>
-        
+
         {/* Tasks List */}
         <div>
           <h2 style={{ marginBottom: '16px' }}>{user?.role === 'Admin' ? 'All Team Tasks' : 'Your Tasks'}</h2>
@@ -220,12 +220,12 @@ const Dashboard = () => {
                         </div>
                         <div style={{ fontSize: '0.75rem', color: 'var(--text-secondary)', marginTop: '4px' }}>Due: {new Date(task.dueDate).toLocaleDateString()}</div>
                       </div>
-                      <select 
+                      <select
                         value={task.status}
                         onChange={(e) => handleStatusChange(task._id, e.target.value)}
-                        style={{ 
-                          padding: '6px 12px', 
-                          borderRadius: '8px', 
+                        style={{
+                          padding: '6px 12px',
+                          borderRadius: '8px',
                           background: 'rgba(0,0,0,0.2)',
                           color: task.status === 'Done' ? 'var(--success)' : task.status === 'In Progress' ? '#c4b5fd' : 'var(--warning)',
                           border: '1px solid var(--border-color)',
