@@ -45,5 +45,4 @@ This project is configured for easy monorepo deployment on Railway.
 2.  **Create Backend Service:** Select the repository, go to Settings > Root Directory and type `/backend`. Add environment variables `MONGO_URI` (from Railway MongoDB plugin) and `JWT_SECRET`.
 3.  **Create Frontend Service:** Select the repository, go to Settings > Root Directory and type `/frontend`. Add environment variable `VITE_API_URL` pointing to your Backend Service URL.
 
-## Demo
-*(Add your 2-5 min demo video link here)*
+
